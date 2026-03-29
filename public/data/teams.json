@@ -1,0 +1,438 @@
+[
+    {
+      "name": "Wright St.",
+      "team_color": "#047155"
+    },
+    {
+      "name": "Michigan",
+      "team_color": "#FFCB05"
+    },
+    {
+      "name": "Arizona",
+      "team_color": "#BF0014"
+    },
+    {
+      "name": "Florida",
+      "team_color": "#EB4319"
+    },
+    {
+      "name": "Gonzaga",
+      "team_color": "#C3C5C8"
+    },
+    {
+      "name": "Oregon",
+      "team_color": "#00934B"
+    },
+    {
+      "name": "UConn",
+      "team_color": "#0C2340"
+    },
+    {
+      "name": "Purdue",
+      "team_color": "#CEB888"
+    },
+    {
+      "name": "Iowa St.",
+      "team_color": "#832533"
+    },
+    {
+      "name": "Nebraska",
+      "team_color": "#E31937"
+    },
+    {
+      "name": "Penn St.",
+      "team_color": "#061440"
+    },
+    {
+      "name": "Virginia",
+      "team_color": "#E24922"
+    },
+    {
+      "name": "Kansas",
+      "team_color": "#0554BB"
+    },
+    {
+      "name": "Alabama",
+      "team_color": "#9E1B32"
+    },
+    {
+      "name": "Vanderbilt",
+      "team_color": "#CFAE70"
+    },
+    {
+      "name": "Tennessee",
+      "team_color": "#FF8200"
+    },
+    {
+      "name": "Saint Mary's (CA)",
+      "team_color": "#053359"
+    },
+    {
+      "name": "St. John's",
+      "team_color": "#C41E3A"
+    },
+    {
+      "name": "Saint Louis",
+      "team_color": "#0741A8"
+    },
+    {
+      "name": "Utah St.",
+      "team_color": "#FFFFFF"
+    },
+    {
+      "name": "Kentucky",
+      "team_color": "#0033A0"
+    },
+    {
+      "name": "Iowa",
+      "team_color": "#FFCE00"
+    },
+    {
+      "name": "Georgia",
+      "team_color": "#831027"
+    },
+    {
+      "name": "Wisconsin",
+      "team_color": "#A00000"
+    },
+    {
+      "name": "Villanova",
+      "team_color": "#12A7DC"
+    },
+    {
+      "name": "Ohio St.",
+      "team_color": "#BA0C2F"
+    },
+    {
+      "name": "SMU",
+      "team_color": "#A80000"
+    },
+    {
+      "name": "Auburn",
+      "team_color": "#BF570D"
+    },
+    {
+      "name": "UCLA",
+      "team_color": "#2774AE"
+    },
+    {
+      "name": "Indiana",
+      "team_color": "#970310"
+    },
+    {
+      "name": "New Mexico",
+      "team_color": "#B82D45"
+    },
+    {
+      "name": "San Diego St.",
+      "team_color": "#A6192E"
+    },
+    {
+      "name": "TCU",
+      "team_color": "#4D1979"
+    },
+    {
+      "name": "UCF",
+      "team_color": "#B8A672"
+    },
+    {
+      "name": "South Fla.",
+      "team_color": "#066A4B"
+    },
+    {
+      "name": "Tulsa",
+      "team_color": "#103493"
+    },
+    {
+      "name": "Baylor",
+      "team_color": "#154734"
+    },
+    {
+      "name": "Miami (OH)",
+      "team_color": "#C41230"
+    },
+    {
+      "name": "Virginia Tech",
+      "team_color": "#6A2C3E"
+    },
+    {
+      "name": "Seton Hall",
+      "team_color": "#0061AA"
+    },
+    {
+      "name": "Akron",
+      "team_color": "#958B64"
+    },
+    {
+      "name": "West Virginia",
+      "team_color": "#002855"
+    },
+    {
+      "name": "Oklahoma",
+      "team_color": "#990000"
+    },
+    {
+      "name": "California",
+      "team_color": "#FDB71C"
+    },
+    {
+      "name": "USC",
+      "team_color": "#9D2235"
+    },
+    {
+      "name": "Minnesota",
+      "team_color": "#65122E"
+    },
+    {
+      "name": "Northwestern",
+      "team_color": "#492F92"
+    },
+    {
+      "name": "Hofstra",
+      "team_color": "#004F9D"
+    },
+    {
+      "name": "UNLV",
+      "team_color": "#CF0A2C"
+    },
+    {
+      "name": "Winthrop",
+      "team_color": "#C41E3A"
+    },
+    {
+      "name": "Troy",
+      "team_color": "#8C323D"
+    },
+    {
+      "name": "Maryland",
+      "team_color": "#CE1126"
+    },
+    {
+      "name": "Rutgers",
+      "team_color": "#CE0E2D"
+    },
+    {
+      "name": "Siena",
+      "team_color": "#157054"
+    },
+    {
+      "name": "Furman",
+      "team_color": "#582C83"
+    },
+    {
+      "name": "Charleston Southern",
+      "team_color": "#00539B"
+    },
+    {
+      "name": "High Point",
+      "team_color": "#253896"
+    },
+    {
+      "name": "Duke",
+      "team_color": "#00539B"
+    },
+    {
+      "name": "Tennessee St.",
+      "team_color": "#3A4093"
+    },
+    {
+      "name": "LIU",
+      "team_color": "#69B9E9"
+    },
+    {
+      "name": "Northern Iowa",
+      "team_color": "#F0BC08"
+    },
+    {
+      "name": "Illinois",
+      "team_color": "#FF5F05"
+    },
+    {
+      "name": "Houston",
+      "team_color": "#C8102E"
+    },
+    {
+      "name": "Michigan St.",
+      "team_color": "#173F35"
+    },
+    {
+      "name": "Texas Tech",
+      "team_color": "#D9291C"
+    },
+    {
+      "name": "Louisville",
+      "team_color": "#C9001F"
+    },
+    {
+      "name": "Arkansas",
+      "team_color": "#A32136"
+    },
+    {
+      "name": "BYU",
+      "team_color": "#0047BA"
+    },
+    {
+      "name": "North Carolina",
+      "team_color": "#7BAFD4"
+    },
+    {
+      "name": "Miami (FL)",
+      "team_color": "#F47423"
+    },
+    {
+      "name": "Clemson",
+      "team_color": "#F56600"
+    },
+    {
+      "name": "Texas",
+      "team_color": "#AF5C37"
+    },
+    {
+      "name": "Santa Clara",
+      "team_color": "#792439"
+    },
+    {
+      "name": "Texas A&M",
+      "team_color": "#500000"
+    },
+    {
+      "name": "VCU",
+      "team_color": "#CA8D1E"
+    },
+    {
+      "name": "Cincinnati",
+      "team_color": "#E00122"
+    },
+    {
+      "name": "Missouri",
+      "team_color": "#DAAD3F"
+    },
+    {
+      "name": "Belmont",
+      "team_color": "#E73C54"
+    },
+    {
+      "name": "Boise St.",
+      "team_color": "#0033A0"
+    },
+    {
+      "name": "Washington",
+      "team_color": "#34026F"
+    },
+    {
+      "name": "Queens",
+      "team_color": "#6D7FA6"
+    },
+    {
+      "name": "North Dakota St.",
+      "team_color": "#00563C"
+    },
+    {
+      "name": "NC State",
+      "team_color": "#c90000"
+    },
+    {
+      "name": "Syracuse",
+      "team_color": "#ff431b"
+    },
+    {
+      "name": "Notre Dame",
+      "team_color": "#b08f23"
+    },
+    {
+      "name": "Kansas St.",
+      "team_color": "#330a57"
+    },
+    {
+      "name": "Marquette",
+      "team_color": "#f7c809"
+    },
+    {
+      "name": "Georgetown",
+      "team_color": "#15284c"
+    },
+    {
+      "name": "Memphis",
+      "team_color": "#004991"
+    },
+    {
+      "name": "Oklahoma St.",
+      "team_color": "#fe5d00"
+    },
+    {
+      "name": "Xavier",
+      "team_color": "#21304e"
+    },
+    {
+      "name": "Creighton",
+      "team_color": "#005daa"
+    },
+    {
+      "name": "Wake Forest",
+      "team_color": "#c5af82"
+    },
+    {
+      "name": "Oregon St.",
+      "team_color": "#da4405"
+    },
+    {
+      "name": "Bradley",
+      "team_color": "#a70909"
+    },
+    {
+      "name": "Dayton",
+      "team_color": "#de1e34"
+    },
+    {
+      "name": "Utah",
+      "team_color": "#be0000"
+    },
+    {
+      "name": "Duquesne",
+      "team_color": "#0d1d41"
+    },
+    {
+      "name": "Western Kentucky",
+      "team_color": "#e13a3e"
+    },
+    {
+      "name": "La Salle",
+      "team_color": "#ffce00"
+    },
+    {
+      "name": "Holy Cross",
+      "team_color": "#662e91"
+    },
+    {
+      "name": "San Francisco",
+      "team_color": "#005936"
+    },
+    {
+      "name": "Wyoming",
+      "team_color": "#715228"
+    },
+    {
+      "name": "Columbia",
+      "team_color": "#79a3db"
+    },
+    {
+      "name": "Toledo",
+      "team_color": "#00539B"
+    },
+    {
+      "name": "Temple",
+      "team_color": "#a41e35"
+    },
+    {
+      "name": "Georgia Tech",
+      "team_color": "#b3a369"
+    },
+    {
+      "name": "Depaul",
+      "team_color": "#0051b8"
+    },
+    {
+      "name": "LSU",
+      "team_color": "#461d76"
+    }
+  ]

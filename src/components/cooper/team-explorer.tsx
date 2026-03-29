@@ -336,7 +336,7 @@ export function TeamExplorer({ rows, teams }: { rows: TeamDataPoint[]; teams: st
               tickFormatter={(value) => formatRounded(Number(value))}
             />
             <ChartTooltip
-              content={({ content, ref, ...props }) => {
+              content={({ content, ...props }) => {
                 const sortedPayload = [...(props.payload ?? [])].sort((left, right) => Number(right.value) - Number(left.value))
                 return (
                   <ChartTooltipContent
